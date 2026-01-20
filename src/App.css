@@ -1,0 +1,12 @@
+/* Clean App.css */
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+  max-width: 100vw;
+}
+
+.content-wrapper {
+  padding: 0 var(--spacing-md);
+  max-width: 1200px;
+  margin: 0 auto;
+}

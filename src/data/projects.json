@@ -1,0 +1,35 @@
+[
+    {
+        "id": "scaling-mongo",
+        "name": "Scaling MongoDB",
+        "description": "A deep dive into sharding strategies and indexing optimization for high-write workloads.",
+        "problem": "Understanding practical limits of MongoDB replica sets vs sharded clusters.",
+        "tech": [
+            "MongoDB",
+            "Docker",
+            "k6 (Load Testing)"
+        ],
+        "links": {
+            "github": "https://github.com/janedoe/mongo-scaling",
+            "demo": "https://mongo-scaling-demo.com"
+        },
+        "learnings": "Learned the intricacies of chunk migration and shard key selection impact on write distribution.",
+        "highlight": "Simulated 100k inserts/sec on local cluster."
+    },
+    {
+        "id": "chat-server",
+        "name": "High Performance Chat Server",
+        "description": "Go-based WebSocket server handling 50k concurrent connections.",
+        "problem": "Creating a lightweight, low-latency messaging infrastructure.",
+        "tech": [
+            "Go",
+            "WebSockets",
+            "Redis Pub/Sub"
+        ],
+        "links": {
+            "github": "https://github.com/janedoe/go-chat"
+        },
+        "learnings": "Optimized memory usage per connection and tuned Linux file descriptors.",
+        "highlight": "Memory footprint < 500MB for 50k users."
+    }
+]

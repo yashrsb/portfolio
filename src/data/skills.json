@@ -1,0 +1,62 @@
+[
+    {
+        "category": "Backend",
+        "skills": [
+            {
+                "name": "Node.js",
+                "level": "Advanced",
+                "note": "Event loop, streams, worker threads"
+            },
+            {
+                "name": "Python",
+                "level": "Advanced",
+                "note": "Django, FastAPI, Scripting"
+            },
+            {
+                "name": "Go",
+                "level": "Intermediate",
+                "note": "Concurrency patterns, gRPC"
+            }
+        ]
+    },
+    {
+        "category": "Databases",
+        "skills": [
+            {
+                "name": "MongoDB",
+                "level": "Advanced",
+                "note": "Aggregation pipeline, indexing queries"
+            },
+            {
+                "name": "PostgreSQL",
+                "level": "Intermediate",
+                "note": "Complex joins, transactions"
+            },
+            {
+                "name": "Redis",
+                "level": "Intermediate",
+                "note": "Caching, Pub/Sub, Lua"
+            }
+        ]
+    },
+    {
+        "category": "Systems & DevOps",
+        "skills": [
+            {
+                "name": "AWS",
+                "level": "Intermediate",
+                "note": "Lambda, S3, SQS, EC2"
+            },
+            {
+                "name": "Docker",
+                "level": "Intermediate",
+                "note": "Multi-stage builds, compose"
+            },
+            {
+                "name": "System Design",
+                "level": "Advanced",
+                "note": "Scalability, Consistency patterns"
+            }
+        ]
+    }
+]

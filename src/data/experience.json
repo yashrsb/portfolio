@@ -1,0 +1,103 @@
+[
+    {
+        "id": "tech-corp",
+        "company": "Tech Corp",
+        "role": "Senior Backend Engineer",
+        "duration": "2021 - Present",
+        "location": "San Francisco, CA",
+        "domain": "Fintech / SaaS",
+        "tech": [
+            "Node.js",
+            "Go",
+            "AWS",
+            "DynamoDB"
+        ],
+        "responsibilities": [
+            "Led the migration of legacy monolith to microservices architecture, improving scalability by 300%.",
+            "Mentored 3 junior engineers and introduced TDD practices.",
+            "Optimized database queries reducing latency by 40%."
+        ],
+        "projects": [
+            {
+                "name": "Real-time Notification System",
+                "problem": "Legacy system could not handle burst traffic (10k+ rps) during market open hours, causing delays and data loss.",
+                "role": "Lead Architect & Developer",
+                "tech": [
+                    "Node.js",
+                    "Redis",
+                    "Kafka",
+                    "AWS Lambda"
+                ],
+                "challenges": [
+                    "Handling massive write throughput",
+                    "Ensuring message ordering for transaction alerts",
+                    "Fault tolerance & DLQ management"
+                ],
+                "solution": [
+                    "Implemented Kafka for decoupled message ingestion",
+                    "Used Redis Lua scripts for rate limiting and deduplication",
+                    "Designed idempotent consumers to handle at-least-once delivery"
+                ],
+                "impact": "Reduced failures by 99.9% and handled 5x traffic increase during peak events."
+            },
+            {
+                "name": "Payment Gateway Integration",
+                "problem": "Need to support multiple payment providers to expand into European markets.",
+                "role": "Backend Lead",
+                "tech": [
+                    "Go",
+                    "gRPC",
+                    "PostgreSQL"
+                ],
+                "challenges": [
+                    "Data consistency across providers",
+                    "Handling currency conversion accurately"
+                ],
+                "solution": [
+                    "Implemented Saga pattern for distributed transactions",
+                    "Created unified payment abstraction layer"
+                ],
+                "impact": "Enabled $2M+ in new regional revenue within Q1."
+            }
+        ]
+    },
+    {
+        "id": "startup-inc",
+        "company": "Startup Inc",
+        "role": "Software Engineer",
+        "duration": "2018 - 2021",
+        "location": "Remote",
+        "domain": "E-commerce",
+        "tech": [
+            "Python",
+            "Django",
+            "PostgreSQL",
+            "Docker"
+        ],
+        "responsibilities": [
+            "Built the core inventory management system from scratch.",
+            "Implemented CI/CD pipelines using GitHub Actions."
+        ],
+        "projects": [
+            {
+                "name": "Inventory Sync Engine",
+                "problem": "Inventory count mismatch between warehouse and storefront.",
+                "role": "Full Stack Engineer",
+                "tech": [
+                    "Python",
+                    "Celery",
+                    "Redis"
+                ],
+                "challenges": [
+                    "Race conditions during high sales",
+                    "Slow update propagation"
+                ],
+                "solution": [
+                    "Implemented optimistic locking",
+                    "Event-driven updates via WebSockets"
+                ],
+                "impact": "Eliminated overselling incidents completely."
+            }
+        ]
+    }
+]
